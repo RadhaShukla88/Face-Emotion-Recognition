@@ -16,7 +16,7 @@ A deep learning project that recognizes human facial emotions from images using 
 - Matplotlib
 
 ## Dataset
-Add the dataset name and link here (for example, FER-2013 on Kaggle).
+for example FER-2013 from Kaggle
 
 ## How to Run
 1. Clone this repository
